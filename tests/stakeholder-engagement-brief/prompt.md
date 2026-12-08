@@ -1,0 +1,1 @@
+Use the `oria-stakeholder-mapping:stakeholder-engagement-brief` skill for `maintenance-portal.json`. Call the named Skill and run its bundled script with a direct Python Bash invocation as instructed. Return the complete stdout verbatim as Markdown, without fences or a preamble.

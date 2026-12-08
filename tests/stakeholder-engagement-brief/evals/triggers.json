@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Prepare a stakeholder engagement brief for a slide with sources from these assessments.",
+    "Turn this power–interest map input into an engagement review and list evidence questions.",
+    "Suggest review steps for confirmed stakeholder quadrants."
+  ],
+  "should_not_trigger": [
+    "Prepare the power–interest matrix and report only the assessed levels.",
+    "Email stakeholders the project plan.",
+    "Summarize the risks in this RAID log."
+  ]
+}

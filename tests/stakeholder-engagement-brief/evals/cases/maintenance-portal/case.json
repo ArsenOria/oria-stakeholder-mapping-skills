@@ -1,0 +1,7 @@
+{
+  "script": "skills/stakeholder-engagement-brief/scripts/build_brief.py",
+  "args": [
+    "stakeholders.json"
+  ],
+  "expected": "expected.md"
+}

@@ -1,0 +1,7 @@
+{
+  "script": "skills/stakeholder-power-interest-map/scripts/map_stakeholders.py",
+  "args": [
+    "stakeholders.json"
+  ],
+  "expected": "expected.md"
+}

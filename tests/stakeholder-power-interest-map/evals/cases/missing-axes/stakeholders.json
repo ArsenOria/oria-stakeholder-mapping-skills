@@ -1,0 +1,39 @@
+{
+  "decision": "Confirm support for the test portal",
+  "as_of": "2026-03-01",
+  "stakeholders": [
+    {
+      "id": "KNOWN",
+      "role": "Design office",
+      "power": {
+        "level": "high",
+        "rationale": "Approves the rollout",
+        "source": "REC-01"
+      },
+      "interest": {
+        "level": "low",
+        "rationale": "Requests a closeout update",
+        "source": "REC-02"
+      }
+    },
+    {
+      "id": "GAP",
+      "role": "Support group",
+      "power": {
+        "level": "high",
+        "rationale": "Asked about sign-off"
+      },
+      "interest": null
+    },
+    {
+      "id": "NONE",
+      "role": "Observers",
+      "power": null,
+      "interest": {
+        "level": "unknown",
+        "rationale": "Participation pending",
+        "source": "REC-03"
+      }
+    }
+  ]
+}

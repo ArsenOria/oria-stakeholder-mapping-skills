@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Map these supplied group scores on a power–interest matrix.",
+    "Show the documented power and interest behind each project role in this stakeholder JSON.",
+    "Which stakeholder roles need evidence before they can be placed?"
+  ],
+  "should_not_trigger": [
+    "Build a slide brief with engagement suggestions from these role assessments.",
+    "Find the contact information of a hiring manager.",
+    "Score service desk options using a weighted decision matrix."
+  ]
+}

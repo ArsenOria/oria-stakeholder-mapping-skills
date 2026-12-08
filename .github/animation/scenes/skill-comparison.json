@@ -1,0 +1,50 @@
+{
+  "id": "skill-comparison",
+  "right_title": "Oria connector",
+  "right_kind": "documented",
+  "story": {
+    "headline": ["Stakeholder", "Mapping"],
+    "description": "Place project roles using supplied evidence for power and interest.",
+    "result": {
+      "label": "Claude stakeholder map",
+      "value": "4 mapped · 1 unplaced",
+      "detail": "Vendor support’s power is still unknown."
+    },
+    "draft": {
+      "label": "Project assessment",
+      "headline": "Plan the maintenance portal rollout",
+      "rows": [
+        ["Operations lead", "High power · high interest"],
+        ["Frontline teams", "Low power · high interest"],
+        ["Vendor support", "Power unknown"]
+      ],
+      "note": "The assessment includes five fictional roles.",
+      "highlight": true
+    },
+    "slide": {
+      "eyebrow": "Maintenance portal rollout / Stakeholder grid",
+      "headline": "4 mapped · 1 unplaced",
+      "exhibit": {
+        "type": "grid",
+        "columns": ["Low interest", "High interest"],
+        "rows": ["High power", "Low power"],
+        "cells": [
+          [
+            {"title": "Keep satisfied", "detail": "Budget committee"},
+            {"title": "Manage closely", "detail": "Operations lead"}
+          ],
+          [
+            {"title": "Keep informed", "detail": "Regional observers"},
+            {"title": "Consult with", "detail": "Frontline teams"}
+          ]
+        ]
+      },
+      "note": "Source: synthetic project notes. Vendor support’s power is unknown."
+    },
+    "flow": [
+      "Map the supplied assessments",
+      "Review placements and gaps",
+      "Export editable PowerPoint with Oria"
+    ]
+  }
+}

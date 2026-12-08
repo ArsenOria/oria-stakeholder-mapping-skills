@@ -1,0 +1,36 @@
+{
+  "decision": "Roll out the maintenance request portal",
+  "as_of": "2026-12-08",
+  "stakeholders": [
+    {
+      "id": "OPS",
+      "role": "Operations lead",
+      "power": {"level": "high", "rationale": "Signs off on the portal rollout", "source": "PILOT-01"},
+      "interest": {"level": "high", "rationale": "Participates in each readiness review", "source": "PILOT-01"}
+    },
+    {
+      "id": "BUD",
+      "role": "Budget committee",
+      "power": {"level": "high", "rationale": "Approves the rollout budget", "source": "PILOT-02"},
+      "interest": {"level": "low", "rationale": "Requests updates at funding milestones only", "source": "PILOT-02"}
+    },
+    {
+      "id": "TEAM",
+      "role": "Frontline teams",
+      "power": {"level": "low", "rationale": "Provide feedback without approval authority", "source": "PILOT-03"},
+      "interest": {"level": "high", "rationale": "Use the request portal on each shift", "source": "PILOT-03"}
+    },
+    {
+      "id": "REG",
+      "role": "Regional observers",
+      "power": {"level": "low", "rationale": "Attend as observers without an approval role", "source": "PILOT-04"},
+      "interest": {"level": "low", "rationale": "Requested the rollout summary only", "source": "PILOT-04"}
+    },
+    {
+      "id": "SUP",
+      "role": "Vendor support",
+      "power": {"level": "unknown", "rationale": "Approval rights still need confirmation", "source": "PILOT-05"},
+      "interest": {"level": "high", "rationale": "Requested to join the support readiness review", "source": "PILOT-05"}
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "oria-stakeholder-mapping",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-stakeholder-mapping",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Map supplied stakeholder assessments and prepare a sourced engagement brief."
+    }
+  ]
+}
